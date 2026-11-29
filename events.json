@@ -6646,5 +6646,31 @@
       }
     ],
     "startDate": "28/11/2026 14:00"
+  },
+  {
+    "endDate": "30/11/2026 21:00",
+    "id": "6f83c02b-90ac-49f6-a138-ad8074d4d7b4",
+    "name": "Lundynamax Hexagel",
+    "pokemons": [
+      {
+        "pokemonId": "615",
+        "pokemonNameFr": "Hexagel",
+        "sauvage": false,
+        "raid": false,
+        "etudeTerrain": false,
+        "etudePonctuelle": false,
+        "encens": false,
+        "oeuf": false,
+        "combatDynamax": true,
+        "photobomb": false,
+        "leurre": false,
+        "leurrePluvieux": false,
+        "leurreMagnetique": false,
+        "leurreMoussu": false,
+        "leurreGlacial": false,
+        "pvp": false
+      }
+    ],
+    "startDate": "30/11/2026 06:00"
   }
 ]
