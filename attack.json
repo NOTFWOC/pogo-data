@@ -4194,11 +4194,22 @@
     "energyDeltaPVE": -50,
     "energyDeltaPVP": -40,
     "id": 615,
-    "nameEng": "KOWTOW_CLEAVE",
-    "nameFr": "KOWTOW_CLEAVE",
+    "nameEng": "Kowtow Cleave",
+    "nameFr": "Génusection",
     "nianticID": "KOWTOW_CLEAVE",
     "powerPVE": 85,
     "powerPVP": 75,
     "type": "TENEBRES"
+  },
+  {
+    "energyDeltaPVE": 18,
+    "energyDeltaPVP": 8,
+    "id": 616,
+    "nameEng": "SOAK_FAST",
+    "nameFr": "SOAK_FAST",
+    "nianticID": "SOAK_FAST",
+    "powerPVE": 6,
+    "powerPVP": 6,
+    "type": "EAU"
   }
 ]

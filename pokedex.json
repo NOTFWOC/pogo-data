@@ -20075,7 +20075,30 @@
   {
     "a_formDatas": [
       {
-        "a_costumeData": [],
+        "a_costumeData": [
+          {
+            "avalaibleInPogo": false,
+            "costumeImages": {
+              "maleshiny": "pm114.fWINTER_2026_01.s.icon.png",
+              "male": "pm114.fWINTER_2026_01.icon.png"
+            },
+            "costumeName": "Tenue des fêtes",
+            "costumeShiny": false,
+            "familyMembers": [
+              {
+                "id": "114ten",
+                "stadeEvo": 1
+              },
+              {
+                "id": "465ten",
+                "stadeEvo": 2
+              }
+            ],
+            "firstAppearanceDate": "22/12/2026",
+            "pokedexOrder": 0,
+            "uniqueCode": "114ten"
+          }
+        ],
         "a_pokeAttackDatas": [
           {
             "charged": false,
@@ -31607,6 +31630,24 @@
             "firstAppearanceDate": "15/11/2023",
             "pokedexOrder": 0,
             "uniqueCode": "194bo"
+          },
+          {
+            "avalaibleInPogo": false,
+            "costumeImages": {
+              "maleshiny": "pm194.fPALDEA_WINTER_2026_01.s.icon.png",
+              "male": "pm194.fPALDEA_WINTER_2026_01.icon.png"
+            },
+            "costumeName": "Tenue des fêtes",
+            "costumeShiny": false,
+            "familyMembers": [
+              {
+                "id": "194ten",
+                "stadeEvo": 1
+              }
+            ],
+            "firstAppearanceDate": "22/12/2026",
+            "pokedexOrder": 1,
+            "uniqueCode": "194ten"
           }
         ],
         "a_pokeAttackDatas": [
@@ -66521,7 +66562,30 @@
   {
     "a_formDatas": [
       {
-        "a_costumeData": [],
+        "a_costumeData": [
+          {
+            "avalaibleInPogo": false,
+            "costumeImages": {
+              "maleshiny": "pm465.fWINTER_2026_01.s.icon.png",
+              "male": "pm465.fWINTER_2026_01.icon.png"
+            },
+            "costumeName": "Tenue des fêtes",
+            "costumeShiny": false,
+            "familyMembers": [
+              {
+                "id": "114ten",
+                "stadeEvo": 1
+              },
+              {
+                "id": "465ten",
+                "stadeEvo": 2
+              }
+            ],
+            "firstAppearanceDate": "22/12/2026",
+            "pokedexOrder": 0,
+            "uniqueCode": "465ten"
+          }
+        ],
         "a_pokeAttackDatas": [
           {
             "charged": false,
@@ -69280,7 +69344,7 @@
         "heightM": 5.4,
         "infographicData": {
           "imgInfografic": "https://raw.githubusercontent.com/NOTFWOC/pogo-data/master/infographies/Dialga_normal.png",
-          "imgShadowInfografic": "https://raw.githubusercontent.com/NOTFWOC/pogo-data/master/infographies/Dialga_obscur.jpg"
+          "imgShadowInfografic": "https://raw.githubusercontent.com/NOTFWOC/pogo-data/master/infographies/Dialga_obscur.png"
         },
         "nameFormEng": "Dialga",
         "nameFormFr": "Dialga",
@@ -107763,6 +107827,65 @@
           {
             "charged": false,
             "legacy": false,
+            "name": "Riposte",
+            "type": "COMBAT"
+          },
+          {
+            "charged": true,
+            "legacy": false,
+            "name": "Voile Miroir",
+            "type": "PSY"
+          }
+        ],
+        "avalaibleInPogo": true,
+        "avalaibleShiny": true,
+        "baseAttack": 97,
+        "baseDefense": 224,
+        "baseStamina": 146,
+        "descriptionDex": "Tout son corps est recouvert d\u0027un mucus gluant. Veillez à ne pas glisser dessus : il en profiterait pour vous mettre une grosse claque !",
+        "dynamax": false,
+        "familyMembers": [
+          {
+            "id": "771",
+            "stadeEvo": 1
+          }
+        ],
+        "formImages": {
+          "maleshiny": "pm771.s.icon.png",
+          "male": "pm771.icon.png"
+        },
+        "genericName": "Concombaffe",
+        "heightM": 0.3,
+        "nameFormEng": "Pyukumuku",
+        "nameFormFr": "Concombaffe",
+        "region": "ALOLA",
+        "shadow": false,
+        "stadeEvo": 1,
+        "tradable": false,
+        "typeA": "EAU",
+        "typeB": "AAUCUN",
+        "uniqueCode": "771",
+        "weightKg": 1.2
+      }
+    ],
+    "candyToEvolve": 0,
+    "familyId": "FAMILY_PYUKUMUKU",
+    "femalePercent": 0.5,
+    "id": "771",
+    "kmBuddyDistance": 3,
+    "legendary": false,
+    "malePercent": 0.5,
+    "mythic": false,
+    "ultraBeast": false
+  },
+  {
+    "a_formDatas": [
+      {
+        "a_costumeData": [],
+        "a_pokeAttackDatas": [
+          {
+            "charged": false,
+            "legacy": false,
             "name": "Roulade",
             "type": "ROCHE"
           },
@@ -112427,6 +112550,9 @@
         },
         "genericName": "Lézargus Gigamax",
         "heightM": 1.9,
+        "infographicData": {
+          "imgInfografic": "https://raw.githubusercontent.com/NOTFWOC/pogo-data/master/infographies/L%C3%A9zargus%20Gigamax_normal.jpg"
+        },
         "nameFormEng": "Gigantamax Inteleon",
         "nameFormFr": "Lézargus Gigamax",
         "region": "GALAR",
@@ -119236,7 +119362,7 @@
         "genericName": "Regidrago",
         "heightM": 2.1,
         "infographicData": {
-          "imgInfografic": "https://cdn.discordapp.com/attachments/753217293756137542/1487865362539216958/avril_Regidrago_Boss_de_Raid_2026-1.jpg?ex\u003d69ecf919\u0026is\u003d69eba799\u0026hm\u003d96bbe76bd1a85f1053f3b286b741ee4fc47468117ac6750e2e150c9a26cec156\u0026"
+          "imgInfografic": "https://raw.githubusercontent.com/NOTFWOC/pogo-data/master/infographies/Regidrago_normal.jpg"
         },
         "nameFormEng": "Regidrago",
         "nameFormFr": "Regidrago",
@@ -126392,7 +126518,26 @@
   {
     "a_formDatas": [
       {
-        "a_costumeData": [],
+        "a_costumeData": [
+          {
+            "avalaibleInPogo": false,
+            "costumeImages": {
+              "maleshiny": "pm980.fWINTER_2026_01.s.icon.png",
+              "male": "pm980.fWINTER_2026_01.icon.png"
+            },
+            "costumeName": "Tenue des fêtes",
+            "costumeShiny": false,
+            "familyMembers": [
+              {
+                "id": "980ten",
+                "stadeEvo": 2
+              }
+            ],
+            "firstAppearanceDate": "22/12/2026",
+            "pokedexOrder": 0,
+            "uniqueCode": "980ten"
+          }
+        ],
         "a_pokeAttackDatas": [
           {
             "charged": false,
