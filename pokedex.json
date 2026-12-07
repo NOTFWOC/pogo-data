@@ -112532,7 +112532,7 @@
           }
         ],
         "avalaibleInPogo": true,
-        "avalaibleShiny": false,
+        "avalaibleShiny": true,
         "baseAttack": 262,
         "baseDefense": 142,
         "baseStamina": 172,
