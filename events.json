@@ -7776,5 +7776,31 @@
       }
     ],
     "startDate": "11/12/2026 17:00"
+  },
+  {
+    "endDate": "14/12/2026 21:00",
+    "id": "827b16f4-0c22-4ed9-b704-e3242ae7b77e",
+    "name": "Lundynamax Evoli",
+    "pokemons": [
+      {
+        "pokemonId": "133",
+        "pokemonNameFr": "Évoli",
+        "sauvage": false,
+        "raid": false,
+        "etudeTerrain": false,
+        "etudePonctuelle": false,
+        "encens": false,
+        "oeuf": false,
+        "combatDynamax": true,
+        "photobomb": false,
+        "leurre": false,
+        "leurrePluvieux": false,
+        "leurreMagnetique": false,
+        "leurreMoussu": false,
+        "leurreGlacial": false,
+        "pvp": false
+      }
+    ],
+    "startDate": "14/12/2026 06:00"
   }
 ]
