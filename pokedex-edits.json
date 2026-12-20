@@ -16,5 +16,11 @@
     "field": "avalaibleShiny",
     "value": true,
     "ts": "2026-11-28T13:42:44.541Z"
+  },
+  {
+    "id": "27a",
+    "field": "dynamax",
+    "value": true,
+    "ts": "2026-12-20T22:18:50.366Z"
   }
 ]
