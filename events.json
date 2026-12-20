@@ -268,7 +268,7 @@
         "oeuf": false,
         "photobomb": false,
         "pokemonId": "37a",
-        "pokemonNameFr": "Goupix d\u0027Alola",
+        "pokemonNameFr": "Goupix d'Alola",
         "raid": false,
         "sauvage": true,
         "leurre": false,
@@ -960,7 +960,7 @@
         "oeuf": false,
         "photobomb": false,
         "pokemonId": "50a",
-        "pokemonNameFr": "Taupiqueur d\u0027Alola",
+        "pokemonNameFr": "Taupiqueur d'Alola",
         "raid": true,
         "sauvage": false,
         "leurre": false,
@@ -1050,7 +1050,7 @@
         "oeuf": false,
         "photobomb": false,
         "pokemonId": "103a",
-        "pokemonNameFr": "Noadkoko d\u0027Alola",
+        "pokemonNameFr": "Noadkoko d'Alola",
         "raid": false,
         "sauvage": true,
         "leurre": false,
@@ -3441,7 +3441,7 @@
         "oeuf": false,
         "photobomb": false,
         "pokemonId": "27a",
-        "pokemonNameFr": "Sabelette d\u0027Alola",
+        "pokemonNameFr": "Sabelette d'Alola",
         "raid": false,
         "sauvage": true,
         "leurre": false,
@@ -3459,7 +3459,7 @@
         "oeuf": false,
         "photobomb": false,
         "pokemonId": "50a",
-        "pokemonNameFr": "Taupiqueur d\u0027Alola",
+        "pokemonNameFr": "Taupiqueur d'Alola",
         "raid": false,
         "sauvage": true,
         "leurre": false,
@@ -3531,7 +3531,7 @@
         "oeuf": false,
         "photobomb": false,
         "pokemonId": "103a",
-        "pokemonNameFr": "Noadkoko d\u0027Alola",
+        "pokemonNameFr": "Noadkoko d'Alola",
         "raid": false,
         "sauvage": false,
         "leurre": false,
@@ -4877,5 +4877,31 @@
       }
     ],
     "startDate": "19/12/2026 14:00"
+  },
+  {
+    "endDate": "21/12/2026 21:00",
+    "id": "df1fbc30-c1a4-4e89-b4a1-453f41b0595e",
+    "name": "Lundynamax Sablette d'Alola",
+    "pokemons": [
+      {
+        "pokemonId": "27a",
+        "pokemonNameFr": "Sabelette d'Alola",
+        "sauvage": false,
+        "raid": false,
+        "etudeTerrain": false,
+        "etudePonctuelle": false,
+        "encens": false,
+        "oeuf": false,
+        "combatDynamax": true,
+        "photobomb": false,
+        "leurre": false,
+        "leurrePluvieux": false,
+        "leurreMagnetique": false,
+        "leurreMoussu": false,
+        "leurreGlacial": false,
+        "pvp": false
+      }
+    ],
+    "startDate": "21/12/2026 06:00"
   }
 ]
