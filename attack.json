@@ -95,7 +95,7 @@
   },
   {
     "energyDeltaPVE": -50,
-    "energyDeltaPVP": -50,
+    "energyDeltaPVP": -45,
     "id": 26,
     "nameEng": "Dig",
     "nameFr": "Tunnel",
@@ -112,7 +112,7 @@
     "nameFr": "Coup Croix",
     "nianticID": "CROSS_CHOP",
     "powerPVE": 50,
-    "powerPVP": 55,
+    "powerPVP": 60,
     "type": "COMBAT"
   },
   {
@@ -233,7 +233,7 @@
     "nameFr": "Canicule",
     "nianticID": "HEAT_WAVE",
     "powerPVE": 95,
-    "powerPVP": 75,
+    "powerPVP": 85,
     "type": "FEU"
   },
   {
@@ -451,13 +451,13 @@
   },
   {
     "energyDeltaPVE": -50,
-    "energyDeltaPVP": -45,
+    "energyDeltaPVP": -40,
     "id": 64,
     "nameEng": "Rock Slide",
     "nameFr": "Éboulement",
     "nianticID": "ROCK_SLIDE",
     "powerPVE": 75,
-    "powerPVP": 75,
+    "powerPVP": 70,
     "type": "ROCHE"
   },
   {
@@ -774,13 +774,13 @@
   },
   {
     "energyDeltaPVE": -33,
-    "energyDeltaPVP": -45,
+    "energyDeltaPVP": -50,
     "id": 96,
     "nameEng": "Mud Bomb",
     "nameFr": "Boue-Bombe",
     "nianticID": "MUD_BOMB",
     "powerPVE": 60,
-    "powerPVP": 65,
+    "powerPVP": 75,
     "type": "SOL"
   },
   {
@@ -920,7 +920,7 @@
   },
   {
     "energyDeltaPVE": -50,
-    "energyDeltaPVP": -45,
+    "energyDeltaPVP": -50,
     "id": 109,
     "nameEng": "Psystrike",
     "nameFr": "Frappe Psy",
@@ -1466,7 +1466,7 @@
   },
   {
     "energyDeltaPVE": 8,
-    "energyDeltaPVP": 5,
+    "energyDeltaPVP": 4,
     "id": 227,
     "nameEng": "Rock Throw",
     "nameFr": "Jet-Pierres",
@@ -2691,13 +2691,13 @@
   },
   {
     "energyDeltaPVE": -50,
-    "energyDeltaPVP": -50,
+    "energyDeltaPVP": -35,
     "id": 324,
     "nameEng": "Synchronoise",
     "nameFr": "Synchropeine",
     "nianticID": "SYNCHRONOISE",
     "powerPVE": 80,
-    "powerPVP": 80,
+    "powerPVP": 65,
     "type": "PSY"
   },
   {
@@ -3200,7 +3200,7 @@
     "nameFr": "Centrifugifle",
     "nianticID": "BRUTAL_SWING",
     "powerPVE": 65,
-    "powerPVP": 55,
+    "powerPVP": 60,
     "type": "TENEBRES"
   },
   {
@@ -3525,7 +3525,7 @@
       }
     },
     "energyDeltaPVE": -33,
-    "energyDeltaPVP": -45,
+    "energyDeltaPVP": -40,
     "id": 391,
     "nameEng": "Triple Axel",
     "nameFr": "Triple Axel",
@@ -3593,7 +3593,7 @@
     "nameFr": "Typhon Hivernal",
     "nianticID": "BLEAKWIND_STORM",
     "powerPVE": 150,
-    "powerPVP": 60,
+    "powerPVP": 70,
     "type": "VOL"
   },
   {
@@ -3610,7 +3610,7 @@
     "nameFr": "Typhon Pyrosable",
     "nianticID": "SANDSEAR_STORM",
     "powerPVE": 150,
-    "powerPVP": 60,
+    "powerPVP": 70,
     "type": "SOL"
   },
   {
@@ -3627,7 +3627,7 @@
     "nameFr": "Typhon Fulgurant",
     "nianticID": "WILDBOLT_STORM",
     "powerPVE": 150,
-    "powerPVP": 60,
+    "powerPVP": 70,
     "type": "ELECTRIK"
   },
   {
@@ -4191,6 +4191,204 @@
     "type": "NORMAL"
   },
   {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 597,
+    "nameEng": "MULTI_ATTACK_NORMAL",
+    "nameFr": "MULTI_ATTACK_NORMAL",
+    "nianticID": "MULTI_ATTACK_NORMAL",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "NORMAL"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 598,
+    "nameEng": "MULTI_ATTACK_FIGHTING",
+    "nameFr": "MULTI_ATTACK_FIGHTING",
+    "nianticID": "MULTI_ATTACK_FIGHTING",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "COMBAT"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 599,
+    "nameEng": "MULTI_ATTACK_FLYING",
+    "nameFr": "MULTI_ATTACK_FLYING",
+    "nianticID": "MULTI_ATTACK_FLYING",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "VOL"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 600,
+    "nameEng": "MULTI_ATTACK_POISON",
+    "nameFr": "MULTI_ATTACK_POISON",
+    "nianticID": "MULTI_ATTACK_POISON",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "POISON"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 601,
+    "nameEng": "MULTI_ATTACK_GROUND",
+    "nameFr": "MULTI_ATTACK_GROUND",
+    "nianticID": "MULTI_ATTACK_GROUND",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "SOL"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 602,
+    "nameEng": "MULTI_ATTACK_ROCK",
+    "nameFr": "MULTI_ATTACK_ROCK",
+    "nianticID": "MULTI_ATTACK_ROCK",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "ROCHE"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 603,
+    "nameEng": "MULTI_ATTACK_BUG",
+    "nameFr": "MULTI_ATTACK_BUG",
+    "nianticID": "MULTI_ATTACK_BUG",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "INSECTE"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 604,
+    "nameEng": "MULTI_ATTACK_GHOST",
+    "nameFr": "MULTI_ATTACK_GHOST",
+    "nianticID": "MULTI_ATTACK_GHOST",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "SPECTRE"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 605,
+    "nameEng": "MULTI_ATTACK_STEEL",
+    "nameFr": "MULTI_ATTACK_STEEL",
+    "nianticID": "MULTI_ATTACK_STEEL",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "ACIER"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 606,
+    "nameEng": "MULTI_ATTACK_FIRE",
+    "nameFr": "MULTI_ATTACK_FIRE",
+    "nianticID": "MULTI_ATTACK_FIRE",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "FEU"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 607,
+    "nameEng": "MULTI_ATTACK_WATER",
+    "nameFr": "MULTI_ATTACK_WATER",
+    "nianticID": "MULTI_ATTACK_WATER",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "EAU"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 608,
+    "nameEng": "MULTI_ATTACK_GRASS",
+    "nameFr": "MULTI_ATTACK_GRASS",
+    "nianticID": "MULTI_ATTACK_GRASS",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "PLANTE"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 609,
+    "nameEng": "MULTI_ATTACK_ELECTRIC",
+    "nameFr": "MULTI_ATTACK_ELECTRIC",
+    "nianticID": "MULTI_ATTACK_ELECTRIC",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "ELECTRIK"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 610,
+    "nameEng": "MULTI_ATTACK_PSYCHIC",
+    "nameFr": "MULTI_ATTACK_PSYCHIC",
+    "nianticID": "MULTI_ATTACK_PSYCHIC",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "PSY"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 611,
+    "nameEng": "MULTI_ATTACK_ICE",
+    "nameFr": "MULTI_ATTACK_ICE",
+    "nianticID": "MULTI_ATTACK_ICE",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "GLACE"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 612,
+    "nameEng": "MULTI_ATTACK_DRAGON",
+    "nameFr": "MULTI_ATTACK_DRAGON",
+    "nianticID": "MULTI_ATTACK_DRAGON",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "DRAGON"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 613,
+    "nameEng": "MULTI_ATTACK_DARK",
+    "nameFr": "MULTI_ATTACK_DARK",
+    "nianticID": "MULTI_ATTACK_DARK",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "TENEBRES"
+  },
+  {
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 614,
+    "nameEng": "MULTI_ATTACK_FAIRY",
+    "nameFr": "MULTI_ATTACK_FAIRY",
+    "nianticID": "MULTI_ATTACK_FAIRY",
+    "powerPVE": 125,
+    "powerPVP": 75,
+    "type": "FEE"
+  },
+  {
     "energyDeltaPVE": -50,
     "energyDeltaPVP": -40,
     "id": 615,
@@ -4211,5 +4409,39 @@
     "powerPVE": 6,
     "powerPVP": 6,
     "type": "EAU"
+  },
+  {
+    "buffData": {
+      "chance": 100,
+      "hm_effect": {
+        "Défense attaquant": -2
+      }
+    },
+    "energyDeltaPVE": -100,
+    "energyDeltaPVP": -40,
+    "id": 617,
+    "nameEng": "ARMOR_CANNON",
+    "nameFr": "ARMOR_CANNON",
+    "nianticID": "ARMOR_CANNON",
+    "powerPVE": 160,
+    "powerPVP": 90,
+    "type": "FEU"
+  },
+  {
+    "buffData": {
+      "chance": 100,
+      "hm_effect": {
+        "Défense attaquant": 1
+      }
+    },
+    "energyDeltaPVE": -33,
+    "energyDeltaPVP": -40,
+    "id": 618,
+    "nameEng": "BITTER_BLADE",
+    "nameFr": "BITTER_BLADE",
+    "nianticID": "BITTER_BLADE",
+    "powerPVE": 75,
+    "powerPVP": 60,
+    "type": "FEU"
   }
 ]
